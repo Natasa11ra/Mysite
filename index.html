@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>RIGHT TIME DOO BEOGRAD</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #3a3a3a;
+            color: #f0f0f0;
+        }
+
+        h1, h2, h3, p, a, label, input, textarea, button {
+            font-size: 22px; /* большой текст */
+        }
+
+        section {
+            padding: 80px 8%;
+            background-color: #3a3a3a;
+            border-bottom: 2px solid #6b6b6b;
+        }
+
+        .steel {
+            background: linear-gradient(145deg, #4c4c4c, #2e2e2e);
+            border: 1px solid #777;
+            box-shadow: inset 0 0 10px rgba(255,255,255,0.1);
+        }
+
+        .hero, .contact-section {
+            position: relative;
+            color: #fff;
+        }
+
+        .hero img, .contact-section img {
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+            filter: brightness(30%);
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .hero-content, .contact-content {
+            max-width: 700px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #5e5e5e;
+            border: 2px solid #9e9e9e;
+            color: #fff;
+            text-decoration: none;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #7a7a7a;
+        }
+
+        /* Контактная форма */
+        .contact-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-top: 50px;
+        }
+
+        .contact-form {
+            width: 40%;
+            padding: 30px;
+            background-color: rgba(60,60,60,0.8);
+            border: 2px solid #8b8b8b;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #aaa;
+            background-color: #4a4a4a;
+            color: #fff;
+            font-size: 20px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 15px;
+            background-color: #6f6f6f;
+            border: 2px solid #9e9e9e;
+            color: #fff;
+            cursor: pointer;
+            font-size: 22px;
+        }
+
+        .contact-form button:hover {
+            background-color: #858585;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- =================== ГЛАВНЫЙ ЭКРАН =================== -->
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1178" alt="hero">
+    
+    <div class="hero-content">
+        <h1 class="steel" style="padding:20px;">RIGHT TIME DOO BEOGRAD</h1>
+        <p>
+            Specijalizovani smo za pružanje naprednih usluga menadžment konsaltinga, poslovnog savetovanja i IT podrške. 
+            Naš tim gradi rešenja koja pomažu kompanijama da optimizuju procese, unaprede efikasnost i uvedu tehnologije koje donose stvarne rezultate.
+        </p>
+        <a href="#contact" class="btn">Odgovorićemo na sva vaša pitanja</a>
+    </div>
+</section>
+
+<!-- =================== ПРО НАС =================== -->
+<section id="about">
+    <h2 class="steel" style="padding:20px;">Ko smo mi</h2>
+    <p>
+        RIGHT TIME DOO Beograd je konsultantska kompanija koja kombinuje poslovno iskustvo i tehnološko znanje kako bi 
+        kreirala održiva rešenja za savremene izazove. Fokusirani smo na strateško planiranje, razvoj poslovnih modela 
+        i unapređenje internih sistema. Naš tim analizira potrebe klijenata, identifikuje ključne tačke rasta i dizajnira 
+        specifične akcione korake. Verujemo u transparentnu komunikaciju, tačne podatke i pouzdanu realizaciju. 
+        Naša misija je da budemo partner koji donosi stabilnost, jasnoću i nove mogućnosti.
+    </p>
+</section>
+
+<!-- =================== СЕРВИСЫ =================== -->
+<section id="services">
+    <h2 class="steel" style="padding:20px;">Šta radimo</h2>
+
+    <h3>Menadžment konsalting</h3>
+    <p>
+        Pomažemo kompanijama da poboljšaju organizacionu strukturu, optimizuju troškove i povećaju efikasnost. 
+        Na osnovu detaljne analize procesa razvijamo strategije koje podržavaju dugoročnu stabilnost. 
+        Naš pristup omogućava preciznije planiranje i jaču kontrolu resursa.
+    </p>
+
+    <h3>Poslovno savetovanje</h3>
+    <p>
+        Savetujemo preduzeća u svim fazama razvoja – od ideje do ekspanzije. 
+        Fokusiramo se na razvoj poslovnih modela, finansijsku održivost i jasnu definiciju ciljeva. 
+        Nudimo konkretne smernice koje pomažu u donošenju ispravnih odluka.
+    </p>
+
+    <h3>IT podrška i tehnička rešenja</h3>
+    <p>
+        Obezbeđujemo pouzdanu IT infrastrukturu uz brzu i stručnu podršku koja smanjuje prekide u radu. 
+        Implementiramo savremene alate, štitimo digitalna okruženja i optimizujemo postojeće sisteme. 
+        Naš tim obezbeđuje stabilnost tehnologije koja pokreće vaše poslovanje.
+    </p>
+</section>
+
+<!-- =================== ПРЕИМУЩЕСТВА =================== -->
+<section id="advantages">
+    <h2 class="steel" style="padding:20px;">Zašto klijenti biraju nas</h2>
+
+    <h3>Precizna analiza i jasne preporuke</h3>
+    <p>
+        Svaki projekat započinjemo dubinskim razumevanjem problema i realnih potreba klijenta, 
+        čime obezbeđujemo rešenja koja donose merljive rezultate.
+    </p>
+
+    <h3>Tehnološka stručnost uz poslovno iskustvo</h3>
+    <p>
+        Kombinujemo znanje iz IT sektora i konsalting prakse, omogućavajući kreiranje efikasnih i savremenih poslovnih sistema.
+    </p>
+
+    <h3>Brza reakcija i stalna podrška</h3>
+    <p>
+        Klijentima pružamo podršku kada im je najpotrebnija – bez čekanja, komplikacija i nepotrebnih procedura.
+    </p>
+</section>
+
+<!-- =================== ПРОЦЕСС =================== -->
+<section id="process">
+    <h2 class="steel" style="padding:20px;">Kako izgleda naš proces</h2>
+
+    <h3>1. Analiza i razumevanje ciljeva</h3>
+    <p>
+        Prikupljamo informacije, analiziramo stanje i definišemo ključne izazove i potrebe kompanije.
+    </p>
+
+    <h3>2. Dizajn strategije i rešenja</h3>
+    <p>
+        Kreiramo detaljan plan koraka, tehničkih rešenja i promena koje vode ka konkretnim rezultatima.
+    </p>
+
+    <h3>3. Implementacija i praćenje</h3>
+    <p>
+        Sprovodimo predložene mere, obezbeđujemo podršku i pratimo učinak kako bismo garantovali uspeh.
+    </p>
+</section>
+
+<!-- =================== КОНТАКТЫ =================== -->
+<section id="contact" class="contact-section">
+    <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1178" alt="contact-bg">
+
+    <h2 class="steel" style="padding:20px;">Stupite u kontakt sa nama</h2>
+
+    <div class="contact-wrapper">
+        <div class="contact-content">
+            <p>
+                Pišite nam putem e-pošte — rado ćemo odgovoriti na sva vaša pitanja i ponuditi smernice koje mogu unaprediti vaše poslovanje. 
+                Svaki upit obrađujemo pažljivo i posvećeno, jer verujemo da dobra komunikacija predstavlja temelj uspešnog partnerstva.
+            </p>
+
+            <p><strong>Email:</strong> info@righttime.pro</p>
+            <p><strong>Adresa:</strong> Sime Pogacarevica 28 c, Kaludjerica, 11000 Grad Beograd, PAK 151904</p>
+        </div>
+
+        <div class="contact-form">
+            <label>Ime</label>
+            <input type="text" placeholder="Vaše ime">
+
+            <label>Email</label>
+            <input type="email" placeholder="Vaš email">
+
+            <label>Poruka</label>
+            <textarea rows="5" placeholder="Vaša poruka"></textarea>
+
+            <button>Pošalji</button>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
